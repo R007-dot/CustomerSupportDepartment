@@ -67,16 +67,56 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
+    <Content Include="ComplaintCategoryManagement.aspx" />
+    <Content Include="Follow-upActionManagement.aspx" />
     <Content Include="Global.asax" />
+    <Content Include="Login.aspx" />
+    <Content Include="MainPage.aspx" />
     <Content Include="site.css" />
+    <Content Include="SupportResponseManagement.aspx" />
     <Content Include="SupportTicketManagement.aspx" />
     <Content Include="Web.config" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="ComplaintCategoryManagement.aspx.cs">
+      <DependentUpon>ComplaintCategoryManagement.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ComplaintCategoryManagement.aspx.designer.cs">
+      <DependentUpon>ComplaintCategoryManagement.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Follow-upActionManagement.aspx.cs">
+      <DependentUpon>Follow-upActionManagement.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Follow-upActionManagement.aspx.designer.cs">
+      <DependentUpon>Follow-upActionManagement.aspx</DependentUpon>
+    </Compile>
     <Compile Include="Global.asax.cs">
       <DependentUpon>Global.asax</DependentUpon>
     </Compile>
+    <Compile Include="Login.aspx.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Login.aspx.designer.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="MainPage.aspx.cs">
+      <DependentUpon>MainPage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="MainPage.aspx.designer.cs">
+      <DependentUpon>MainPage.aspx</DependentUpon>
+    </Compile>
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SupportResponseManagement.aspx.cs">
+      <DependentUpon>SupportResponseManagement.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SupportResponseManagement.aspx.designer.cs">
+      <DependentUpon>SupportResponseManagement.aspx</DependentUpon>
+    </Compile>
     <Compile Include="SupportTicketManagement.aspx.cs">
       <DependentUpon>SupportTicketManagement.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
